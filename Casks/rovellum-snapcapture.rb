@@ -1,6 +1,6 @@
 cask "rovellum-snapcapture" do
-  version "1.2.234,406"
-  sha256 "80c16b8e98b90f5c4c64057fadc9b51765b2a5b3ef044caec2e6ced9002d891d"
+  version "1.2.235,407"
+  sha256 "283386ffb7dd022ecf3091543c661ae6204e01eca4e839653f2295dbc52a7cd4"
 
   url "https://rovellum.com/download/Rovellum-SnapCapture-#{version.csv.first}-#{version.csv.second}.dmg"
   name "SnapCapture"
